@@ -1,4 +1,4 @@
-<img width="1056" height="626" alt="Screenshot 2026-11-30 102822" src="https://github.com/user-attachments/assets/23db8183-4bb8-462e-aceb-197a3a25f404" /># EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
+EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIER
 
 | **Name:** |Sanjai.K | **Reg. No.:** |26011808 |
 |---|---|---|---|
